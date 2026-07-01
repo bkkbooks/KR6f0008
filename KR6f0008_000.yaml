@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6f0008/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說大乘菩薩藏正法經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T11/T11n0316.xml
+    old_id: T11n0316
+hash: sha256:8859aae773561ade77dc036398dbab11817e5c3736904ff88a81c32ee45f28c0
