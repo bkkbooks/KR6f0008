@@ -61,7 +61,7 @@ assets:
   - {seq: 39, filename: KR6f0008_039-T.yaml, hash: 'sha256:9a3c10fee6acc38cd53febf8311831e5fa16b14ebcb70882c96552e7686dfc31'}
   - {seq: 40, filename: KR6f0008_040-T.yaml, hash: 'sha256:dcf7c82db6b690b1e346c131289c4476dbb56072c0f1cab224db080307cd9d38'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6f0008_000-T.markers.yaml, hash: 'sha256:5814187d52e46eed9cccb14319de3e324ef51f28277638922461ab07242a1c7e'}
+  - {seq: 0, role: markers, filename: assets/KR6f0008_000-T.markers.yaml, hash: 'sha256:2b5c911a82b71cb1528a609f9e52c1766822d0209fb8e790ec080ceb79e75fa4'}
   - {seq: 1, role: markers, filename: assets/KR6f0008_001-T.markers.yaml, hash: 'sha256:aa057fdbebd157bf974508a2cfd0de8ee61c24fad56bb9af5f26a49663bc16b9'}
   - {seq: 2, role: markers, filename: assets/KR6f0008_002-T.markers.yaml, hash: 'sha256:f29b6f7e4d1f82f666326a9b908bf338001e6af35e2db7304d7c4b3f3335bee1'}
   - {seq: 3, role: markers, filename: assets/KR6f0008_003-T.markers.yaml, hash: 'sha256:b4d4aa395a223564699ffa8f160c530c2ee5ed626666a3e30fb6c6cfc21ce4bb'}
@@ -769,4 +769,4 @@ table_of_contents:
     十'
   type: juan
   level: 1
-hash: sha256:284f7749475b8291375c732be5383d2b122cebb68a72425e48f429e6d7646354
+hash: sha256:253ed1095c9d60d496ffed6df075f63de6be124d037d4a96fff0726e735001ac
